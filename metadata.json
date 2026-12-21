@@ -1,0 +1,6 @@
+{
+  "name": "SafeRoute AI",
+  "description": "AI Personal Safety Route Predictor — Find routes that consider your safety, not just distance. Understand possible risks before you start your journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
